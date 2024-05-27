@@ -1,0 +1,1 @@
+Detailed instructions for installing the package via pip.
