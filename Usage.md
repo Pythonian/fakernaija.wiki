@@ -1,0 +1,2 @@
+- Basic Usage: Simple examples of how to use the main features of the package.
+- Advanced Usage: More complex examples and use cases.
